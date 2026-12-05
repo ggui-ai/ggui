@@ -451,6 +451,12 @@ export async function packAndInstall(): Promise<TarballInstallHandle> {
   env['npm_config_package_lock'] = 'false';
   env['npm_config_audit'] = 'false';
   env['npm_config_fund'] = 'false';
+  // The install line the CLI README gives Linux x64 users. A transitive
+  // dependency (onnxruntime-node, via @huggingface/transformers) downloads
+  // optional CUDA binaries on linux/x64 from a location that now answers 404,
+  // and fails the whole install. Skipping that download leaves the CPU
+  // runtime, which ships in the npm tarball. Elsewhere it is a no-op.
+  env['ONNXRUNTIME_NODE_INSTALL_CUDA'] = 'skip';
   assertNoBannedEnv(env);
   const result = spawnSync(
     'npm',
