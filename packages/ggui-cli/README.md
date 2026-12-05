@@ -17,6 +17,8 @@ npm install -g @ggui-ai/cli
 npx @ggui-ai/cli --help
 ```
 
+On Linux x64, install with `ONNXRUNTIME_NODE_INSTALL_CUDA=skip npm install -g @ggui-ai/cli`: a dependency's optional GPU download is no longer available upstream, and with it skipped the CLI installs and runs on the CPU.
+
 For a new project, install this package and start `ggui serve` with `--mcp-only` (no `ggui.json` required) to get a server you can pair against:
 
 ```bash
