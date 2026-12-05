@@ -1,44 +1,19 @@
 # Security Policy
 
+GGUI is shutting down: its hosted ggui.ai services stop on 11 December 2026, and from there GGUI is an experimental open-source project, archived under Apache 2.0.
+
 ## Supported Versions
 
-GGUI is pre-1.0. Every `@ggui-ai/*` package is published together as one wave with one version, and security fixes ship in the **next wave of the current line** — there are no back-ported patch releases for earlier waves during 0.x.
-
-| Line                   | Security fixes        | Notes                                                                                                                |
-| ---------------------- | --------------------- | -------------------------------------------------------------------------------------------------------------------- |
-| Current `0.MINOR`      | ✅ next wave          | The line `npm view @ggui-ai/cli version` reports. Install it with `npm install @ggui-ai/cli@latest`.                 |
-| The previous `0.MINOR` | ❌ upgrade to current | Still speaks the wire the current line accepts (N−1 compatibility), so upgrading is a version bump, not a migration. |
-| Older lines            | ❌ upgrade to current | They receive no fixes.                                                                                               |
-
-The wire schema is still a draft: its version is `PROTOCOL_VERSION` in `@ggui-ai/protocol`. A fix that has to change the wire follows the [version policy](https://docs.ggui.ai/protocol/version-policy/) like any other change. Once `1.0.0` ships, this table gains a support window for older majors.
+No version receives fixes. As of 7 December 2026 the `@ggui-ai/*` packages are no longer maintained, and every one is marked deprecated on npm. The last published wave is 0.29.0.
 
 ## Reporting a Vulnerability
 
 **Please do not open a public GitHub issue for a security vulnerability.**
 
-Email **`hello@ggui.ai`** with `[security]` in the subject. That inbox is read by a person every business day; it is the same door every other request to the project goes through, and it is the one that is actually staffed.
+Email **`hello@ggui.ai`** with `[security]` in the subject.
 
-Please include:
+- Until 11 December 2026, reports are acknowledged, and those that affect the hosted service are assessed.
+- Reports about the packages get an assessment and, where it is warranted, a published advisory with no fixed version, so users know to stop using the package or fork it.
+- `hello@ggui.ai` is read until 18 December 2026. After that, no response is promised.
 
-- A description of the vulnerability and its potential impact
-- Steps to reproduce, or a minimal proof of concept
-- The affected package and version (`npm ls @ggui-ai/mcp-server` prints it, for example)
-- Any suggested mitigation
-
-## Response Timeline
-
-- **Acknowledgement** within **3 business days** of receipt
-- **Triage and an initial assessment** within **7 business days**
-- **Coordinated disclosure** with you before any public advisory or fix ships
-
-A report of remote code execution, an authentication or authorization bypass, or credential exfiltration is treated as the project's highest priority from the moment it is read.
-
-## Disclosure
-
-Once a fix is available:
-
-1. We publish the fixed wave on npm
-2. We may publish a GitHub Security Advisory on `ggui-ai/ggui` crediting you with your consent
-3. If we publish an advisory, we name it (and the CVE, if one is assigned) in that wave's release notes
-
-We appreciate responsible disclosure and credit reporters in advisories with their consent.
+Published advisories stay at https://github.com/ggui-ai/ggui/security/advisories.

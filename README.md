@@ -12,7 +12,7 @@
   <a href="https://github.com/ggui-ai/ggui/releases">Releases</a>
 </p>
 
-> 🚧 **Public preview — pre-1.0.** All 32 `@ggui-ai/*` packages ship in lockstep minor waves — the badges below show the current one; the protocol is a draft and may still change between waves. Pin exact versions (see badges below) and watch [Releases](https://github.com/ggui-ai/ggui/releases) for each wave's notes; `v1.0` marks the protocol freeze.
+> **GGUI is shutting down.** Its hosted ggui.ai services stop on 11 December 2026. From here, GGUI is an experimental open-source project: the code stays open under Apache 2.0, and its repositories are archived on that date. As of 7 December 2026 it is no longer developed or maintained and receives no fixes, security fixes included. What we built, what we concluded, and the approaches we would point you to now: https://blog.ggui.ai/what-building-ggui-taught-us/. Thank you to everyone who tried it, filed issues and sent pull requests.
 
 ---
 
