@@ -126,10 +126,6 @@ connect server-to-server and ignore CORS entirely.
 
 Install cloudflared via your package manager: `brew install cloudflared` (macOS), `apt install cloudflared` (Debian), or grab a binary from [cloudflare.com/products/tunnel](https://www.cloudflare.com/products/tunnel/).
 
-### 4. Use the hosted GGUI cloud — `mcp.ggui.ai`
-
-To skip self-hosting, use the hosted service (Public preview): sign in at [the GGUI console](https://console.ggui.ai) → create an app → mint a connector key. Paste the bare `https://mcp.ggui.ai` endpoint into your chat host's connector settings — no tunnel, no server to run.
-
 ---
 
 ## The `ggui` CLI
@@ -144,7 +140,7 @@ To skip self-hosting, use the hosted service (Public preview): sign in at [the G
 | `ggui gadget`    | Author + publish + install client-side libraries (maps, charts, camera, clipboard, anything) wrapped as GGUI hooks/components so the generator can use them — `create`, `publish`, `install`.                      |
 | `ggui theme`     | Validate and inspect `ggui.json#theme` DTCG documents — `ggui theme validate <path>`. Catches schema errors before they reach the runtime.                                                                         |
 
-Plus auth verbs for the hosted path: `ggui login` / `ggui logout` / `ggui whoami` / `ggui keys`. Run `ggui --help` for the top-level overview, or `ggui <verb> --help` for per-command flags.
+Run `ggui --help` for the top-level overview, or `ggui <verb> --help` for per-command flags.
 
 Full CLI reference: [`@ggui-ai/cli` README](./packages/ggui-cli/README.md).
 
@@ -273,7 +269,7 @@ Plus 26 supporting packages under [`packages/`](./packages) spanning the runtime
 
 ## Hosted providers
 
-Self-hosting is the primary path. For managed infrastructure (no server to run, no LLM key to wire, hosted dashboards), the first-party hosted endpoint at **`mcp.ggui.ai`** is live — see [path 4](#4-use-the-hosted-ggui-cloud--mcpgguiai) above. [Guuey](https://guuey.com) hosts an upgraded experience built on top of the protocol. The protocol is identical on all paths — you can move between self-hosted and hosted without rewriting anything against this SDK.
+Self-hosting is the primary path. [Guuey](https://guuey.com) hosts an upgraded experience built on top of the protocol. The protocol is identical on all paths — you can move between self-hosted and hosted without rewriting anything against this SDK.
 
 ## Contributing
 
